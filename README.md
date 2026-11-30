@@ -18,5 +18,5 @@ A 5-layer BTC race bot for the make.fun 24h bars-replay race. Long-only, one pos
 
 ## Grade
 
-- Net PnL: +$PENDING USDC (grade-local rev1, driver process)
-- Trades / win rate / max drawdown / rejected: PENDING
+- Net PnL: +$7.687672 USDC (grade-local rev1, driver process)
+- Trades / win rate / max drawdown / rejected: 4 trades, win rate 100%, max drawdown 0.50%, 0 rejected; fees $0.432763 (net PnL at 2x fees +$7.252165)
